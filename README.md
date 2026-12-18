@@ -90,6 +90,6 @@ This project includes custom handheld device assembly brackets for each hardware
 The documentation, images and 3D-printed bracket designs (SolidWorks and STL files) in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The full license text is in [LICENSE](LICENSE).
 
 * **Non-commercial use** (research, teaching, personal study) is free, provided you give appropriate credit to this repository.
-* **Commercial use** is not covered by this license. Please contact us by opening an issue for a separate commercial license.
+* **Commercial use** is not covered by this license. Please contact us by email (weichendai [at] hdu [dot] edu [dot] cn) or by opening an issue for a separate commercial license.
 
 The third-party software listed above (FAST-LIVO2, FAST-Calib, Livox SDK2 and the drivers) is not included in this repository and is governed by its own license.

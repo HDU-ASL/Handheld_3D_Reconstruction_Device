@@ -90,6 +90,6 @@ LIV_handheld：[https://github.com/xuankuzcr/LIV_handhold](https://github.com/xu
 本仓库中的文档、图片和 3D 打印支架图纸（SolidWorks 与 STL 文件）采用[知识共享署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)，许可全文见 [LICENSE](LICENSE)。
 
 * **非商业用途**（科研、教学、个人学习）免费使用，须注明出处（本仓库）。
-* **商业用途**不在本许可范围内，请通过 Issue 联系我们，另行授权。
+* **商业用途**不在本许可范围内，请发邮件至 weichendai [at] hdu [dot] edu [dot] cn，或通过 Issue 联系我们，另行授权。
 
 上文列出的第三方软件（FAST-LIVO2、FAST-Calib、Livox SDK2 及各驱动）不包含在本仓库中，遵循其各自的许可。
