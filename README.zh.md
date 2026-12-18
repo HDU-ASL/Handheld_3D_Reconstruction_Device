@@ -1,5 +1,7 @@
 # 手持三维重建设备
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 [English](README.md) | 中文
 
 基于 Jetson Nano 和 FAST-LIVO2 算法的手持三维重建设备。
@@ -65,15 +67,15 @@ LIV_handheld：[https://github.com/xuankuzcr/LIV_handhold](https://github.com/xu
 
 **打印建议**：
 * 推荐材料：PLA+ 或 PETG（需保证一定的结构强度以支撑雷达与电池）
-* 组装说明可参考知识文档中的 [设备连接方案](知识文档/device-connection-scheme.md)。
+* 组装说明可参考知识文档中的 [设备连接方案](知识文档/设备连接方案.md)。
 
 ## 快速开始
 
-1. 按照 [环境搭建与驱动调试](知识文档/environment-setup-and-driver-debugging.md) 配置 Jetson Nano 系统环境
-2. 按照 [设备连接方案](知识文档/device-connection-scheme.md) 连接硬件
-3. 按照 [海康工业相机内参标定](知识文档/hikvision-camera-intrinsic-calibration.md) 完成相机内参标定
-4. 按照 [外参标定——FAST-Calib](知识文档/extrinsic-calibration-fast-calib.md) 完成雷达-相机联合标定
-5. 按照 [FAST-LIVO2 算法运行](知识文档/fast-livo2-algorithm-running.md) 启动建图
+1. 按照 [环境搭建与驱动调试](知识文档/环境搭建与驱动调试.md) 配置 Jetson Nano 系统环境
+2. 按照 [设备连接方案](知识文档/设备连接方案.md) 连接硬件
+3. 按照 [海康工业相机内参标定](知识文档/海康工业相机内参标定.md) 完成相机内参标定
+4. 按照 [外参标定——FAST-Calib](知识文档/外参标定——FAST-Calib.md) 完成雷达-相机联合标定
+5. 按照 [FAST-LIVO2 算法运行](知识文档/FAST-LIVO2算法运行.md) 启动建图
 
 ## 致谢
 
@@ -82,3 +84,12 @@ LIV_handheld：[https://github.com/xuankuzcr/LIV_handhold](https://github.com/xu
 - [Livox SDK2](https://github.com/Livox-SDK/Livox-SDK2) - Livox 激光雷达 SDK
 - [livox_ros_driver2](https://github.com/Livox-SDK/livox_ros_driver2) - Livox ROS 驱动
 - [mvs_ros_driver](https://github.com/HIKROBOT/mvs_ros_driver) - 海康工业相机 ROS 驱动
+
+## 许可
+
+本仓库中的文档、图片和 3D 打印支架图纸（SolidWorks 与 STL 文件）采用[知识共享署名-非商业性使用 4.0 国际许可协议（CC BY-NC 4.0）](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)，许可全文见 [LICENSE](LICENSE)。
+
+* **非商业用途**（科研、教学、个人学习）免费使用，须注明出处（本仓库）。
+* **商业用途**不在本许可范围内，请通过 Issue 联系我们，另行授权。
+
+上文列出的第三方软件（FAST-LIVO2、FAST-Calib、Livox SDK2 及各驱动）不包含在本仓库中，遵循其各自的许可。

@@ -1,5 +1,7 @@
 # Handheld 3D Reconstruction Device
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+
 English | [中文](README.zh.md)
 
 A handheld 3D reconstruction device based on Jetson Nano and FAST-LIVO2 algorithm.
@@ -82,3 +84,12 @@ This project includes custom handheld device assembly brackets for each hardware
 - [Livox SDK2](https://github.com/Livox-SDK/Livox-SDK2) - Livox LiDAR SDK
 - [livox_ros_driver2](https://github.com/Livox-SDK/livox_ros_driver2) - Livox ROS driver
 - [mvs_ros_driver](https://github.com/HIKROBOT/mvs_ros_driver) - Hikvision industrial camera ROS driver
+
+## License
+
+The documentation, images and 3D-printed bracket designs (SolidWorks and STL files) in this repository are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/). The full license text is in [LICENSE](LICENSE).
+
+* **Non-commercial use** (research, teaching, personal study) is free, provided you give appropriate credit to this repository.
+* **Commercial use** is not covered by this license. Please contact us by opening an issue for a separate commercial license.
+
+The third-party software listed above (FAST-LIVO2, FAST-Calib, Livox SDK2 and the drivers) is not included in this repository and is governed by its own license.
